@@ -1,0 +1,8 @@
+{
+  "name": "线性规划智能求解实验室",
+  "description": "提供线性规划输入、标准数学建模、单纯形算法动态迭代演示、Python Scipy/PuLP 关联验证、结果分析和AI智能解释的互动教学平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
